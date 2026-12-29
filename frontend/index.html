@@ -1,0 +1,504 @@
+<!DOCTYPE html><html lang="pt-BR"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Início — Grupo Sem Apego</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'coral': '#E85D4A',
+        'amber': '#D97707',
+        'amber-container': '#FFEDE3',
+        'on-amber-container': '#4D2600',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#041534',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1B2A4A',
+        'light-on-primary-container': '#D9E2FF',
+        'light-secondary': '#AC3224',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFDAD4',
+        'light-on-secondary-container': '#680100',
+        'light-tertiary': '#904D00',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFDCC3',
+        'light-on-tertiary-container': '#4D2600',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FBF8FC',
+        'light-on-background': '#1B1B1E',
+        'light-surface': '#FBF8FC',
+        'light-surface-dim': '#DBD9DC',
+        'light-surface-bright': '#FBF8FC',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F3F6',
+        'light-surface-container': '#EFEDF0',
+        'light-surface-container-high': '#EAE7EB',
+        'light-surface-container-highest': '#E4E2E5',
+        'light-on-surface': '#1B1B1E',
+        'light-surface-variant': '#E1E2EB',
+        'light-on-surface-variant': '#45464E',
+        'light-outline': '#75777F',
+        'light-outline-variant': '#C5C6CF',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Text"', 'sans-serif'],
+        'headline': ['"Red Hat Text"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Text:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col lg:flex-row" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Sidebar Desktop -->
+    <aside class="hidden lg:flex lg:flex-col lg:w-64 lg:shrink-0 bg-light-surface-container-lowest border-r border-light-outline-variant min-h-[1024px] p-gutter-lg justify-between" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <div class="flex flex-col gap-gutter-xl">
+        <a href="#topo" class="flex items-center gap-3 focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary rounded-md">
+          <span class="inline-flex items-center justify-center w-10 h-10 rounded-md bg-light-primary text-light-on-primary">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">queue_music</span>
+          </span>
+          <div class="flex flex-col">
+            <span class="font-headline text-headline-sm text-light-primary" data-design-text-token="headline-sm">Grupo Sem Apego</span>
+            <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">11 integrantes</span>
+          </div>
+        </a>
+
+        <nav aria-label="Navegação principal" class="flex flex-col gap-1.5">
+          <a href="#topo" aria-current="page" class="flex items-center gap-3 px-3.5 py-2.5 rounded-md bg-light-primary text-light-on-primary font-body text-label-lg transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">home</span>
+            <span data-design-text-token="label-lg">Início</span>
+          </a>
+          <a href="#lista-eventos" class="flex items-center gap-3 px-3.5 py-2.5 rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-primary font-body text-label-lg transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">calendar_month</span>
+            <span data-design-text-token="label-lg">Calendário</span>
+          </a>
+          <a href="members.html" class="flex items-center gap-3 px-3.5 py-2.5 rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-primary font-body text-label-lg transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">groups</span>
+            <span data-design-text-token="label-lg">Integrantes</span>
+          </a>
+          <a href="#evento-destaque" class="flex items-center gap-3 px-3.5 py-2.5 rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-primary font-body text-label-lg transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">fact_check</span>
+            <span data-design-text-token="label-lg">Presenças</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="flex flex-col gap-gutter-md pt-gutter-md border-t border-light-outline-variant">
+        <div class="bg-light-surface-container-low rounded-md p-3 flex flex-col gap-2">
+          <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Visualização de perfil</span>
+          <div class="grid grid-cols-2 gap-1 bg-light-surface-container p-1 rounded-sm">
+            <button type="button" id="btn-role-admin" class="rounded-sm px-2 py-1.5 font-body text-label-md bg-light-surface-container-lowest text-light-primary shadow-sm transition-colors duration-state-change">Admin</button>
+            <button type="button" id="btn-role-musico" class="rounded-sm px-2 py-1.5 font-body text-label-md text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Músico</button>
+          </div>
+        </div>
+        <a href="#topo" class="flex items-center gap-3 px-3.5 py-2 rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-primary font-body text-label-lg transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">logout</span>
+          <span data-design-text-token="label-lg">Sair</span>
+        </a>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <div class="flex-1 flex flex-col min-w-0">
+      <!-- Mobile Top Bar -->
+      <header class="lg:hidden bg-light-surface-container-lowest border-b border-light-outline-variant px-gutter-md py-3 flex items-center justify-between sticky top-0 z-20">
+        <div class="flex items-center gap-2.5">
+          <span class="inline-flex items-center justify-center w-9 h-9 rounded-md bg-light-primary text-light-on-primary">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">queue_music</span>
+          </span>
+          <span class="font-headline text-headline-sm text-light-primary" data-design-text-token="headline-sm">Grupo Sem Apego</span>
+        </div>
+        <div class="flex items-center gap-2">
+          <button type="button" id="btn-mobile-role" class="rounded-full bg-light-surface-container-low border border-light-outline-variant px-3 py-1 font-body text-label-sm text-light-primary">Admin</button>
+          <img src="images/image_1.png" alt="Foto de Mariana Silva" class="w-9 h-9 rounded-full object-cover border border-light-outline-variant">
+        </div>
+      </header>
+
+      <main id="topo" class="flex-1 w-full max-w-[1120px mx-auto px-gutter-md lg:px-gutter-xl py-gutter-lg pb-24 lg:pb-gutter-xl flex flex-col gap-gutter-lg">
+        <!-- Greeting & Header -->
+        <section class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-gutter-md">
+          <div class="flex items-center gap-gutter-md">
+            <img src="images/image_1.png" alt="Mariana Silva" class="hidden lg:block w-14 h-14 rounded-full object-cover border-2 border-light-surface-container-lowest shadow-sm">
+            <div class="flex flex-col gap-0.5">
+              <p class="font-body text-body-md text-light-on-surface-variant" id="greeting-role" data-design-text-token="body-md">Boa tarde • Administradora e Artista</p>
+              <h1 class="font-headline text-display-lg-mobile lg:text-headline-lg text-light-primary text-balance" data-design-text-token="headline-lg">Olá, Mariana Silva</h1>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-gutter-sm">
+            <button id="btn-novo-evento" data-component-id="button-coral" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-gutter-sm rounded-md bg-light-secondary text-light-on-secondary px-gutter-lg py-3 font-body text-label-lg transition-colors duration-state-change ease-state-change hover:opacity-90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-secondary">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">add_circle</span>
+              <span data-design-text-token="label-lg">Novo evento</span>
+            </button>
+          </div>
+        </section>
+
+        <!-- Summary Metrics -->
+        <section id="resumo-banda" aria-label="Resumo da banda" class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-md items-stretch">
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-sm h-full">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span class="font-body text-label-lg text-light-on-surface-variant" data-design-text-token="label-lg">Integrantes</span>
+              <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container-low text-light-primary">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">groups</span>
+              </span>
+            </div>
+            <div class="flex items-baseline gap-2">
+              <span class="font-headline text-display-lg text-light-primary tabular-nums" data-design-text-token="display-lg">11</span>
+              <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">9 músicos e 2 artistas</span>
+            </div>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-sm h-full">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span class="font-body text-label-lg text-light-on-surface-variant" data-design-text-token="label-lg">Próximo evento</span>
+              <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-secondary-container text-light-on-secondary-container">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">event</span>
+              </span>
+            </div>
+            <div class="flex items-baseline gap-2">
+              <span class="font-headline text-display-lg text-light-primary tabular-nums" data-design-text-token="display-lg">1</span>
+              <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Show em 18 de janeiro</span>
+            </div>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-sm h-full">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span class="font-body text-label-lg text-light-on-surface-variant" data-design-text-token="label-lg">Confirmações</span>
+              <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-success-container text-on-success-container">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">how_to_reg</span>
+              </span>
+            </div>
+            <div class="flex items-baseline gap-2">
+              <span id="summary-confirmed-count" class="font-headline text-display-lg text-light-primary tabular-nums" data-design-text-token="display-lg">8</span>
+              <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">de 11 confirmados</span>
+            </div>
+          </article>
+        </section>
+
+        <!-- Featured Next Show + RSVP & Visual Summary -->
+        <section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-stretch">
+          <!-- Featured Show Card -->
+          <article id="evento-destaque" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="lg:col-span-7 bg-light-surface-container-lowest rounded-xl border border-light-outline-variant overflow-hidden shadow-sm flex flex-col justify-between">
+            <div class="relative h-48 sm:h-52 w-full overflow-hidden">
+              <img src="images/image_2.png" alt="Palco iluminado para a Noite de Música ao Vivo" class="w-full h-full object-cover">
+              <div class="absolute top-4 left-4 flex items-center gap-2">
+                <span data-component-id="badge-coral" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-1.5 rounded-full bg-light-secondary-container text-light-on-secondary-container px-3 py-1 font-body text-label-md shadow-sm">
+                  <span class="material-symbols-outlined text-[15px]" aria-hidden="true">music_note</span>
+                  <span data-design-text-token="label-md">Próximo show</span>
+                </span>
+              </div>
+            </div>
+
+            <div class="p-gutter-lg flex flex-col gap-gutter-md flex-1 justify-between">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <h2 class="font-headline text-headline-md text-light-primary text-balance" data-design-text-token="headline-md">Noite de Música ao Vivo</h2>
+                  <span id="my-rsvp-badge" data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-1.5 rounded-full bg-success-container text-on-success-container px-3 py-1 font-body text-label-md">
+                    <span class="material-symbols-outlined text-[15px]" aria-hidden="true">check_circle</span>
+                    <span data-design-text-token="label-md">Sua presença: Confirmada</span>
+                  </span>
+                </div>
+
+                <div class="flex flex-wrap items-center gap-x-gutter-lg gap-y-2 text-light-on-surface-variant">
+                  <div class="flex items-center gap-1.5">
+                    <span class="material-symbols-outlined text-coral text-[18px]" aria-hidden="true">calendar_today</span>
+                    <span class="font-body text-body-md tabular-nums" data-design-text-token="body-md">18 de janeiro, às 20h</span>
+                  </div>
+                  <div class="flex items-center gap-1.5">
+                    <span class="material-symbols-outlined text-coral text-[18px]" aria-hidden="true">location_on</span>
+                    <span class="font-body text-body-md" data-design-text-token="body-md">Espaço Cultural Central</span>
+                  </div>
+                </div>
+              </div>
+
+              <footer class="flex flex-wrap items-center justify-between gap-gutter-sm pt-gutter-md border-t border-light-outline-variant">
+                <div class="flex flex-wrap items-center gap-gutter-sm">
+                  <button id="btn-rsvp-vou" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-sm rounded-md bg-success text-on-success px-gutter-md py-2.5 font-body text-label-lg transition-colors duration-state-change ease-state-change hover:opacity-95 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-success">
+                    <span class="material-symbols-outlined text-[18px]" aria-hidden="true">check_circle</span>
+                    <span data-design-text-token="label-lg">Vou</span>
+                  </button>
+                  <button id="btn-rsvp-nao" data-component-id="button-with-icon-decline" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-sm rounded-md bg-light-surface-container-lowest text-light-error border border-light-outline-variant px-gutter-md py-2.5 font-body text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-error-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-error">
+                    <span class="material-symbols-outlined text-[18px]" aria-hidden="true">cancel</span>
+                    <span data-design-text-token="label-lg">Não poderei ir</span>
+                  </button>
+                </div>
+
+                <a href="#evento-destaque" class="inline-flex items-center gap-1 font-body text-label-lg text-light-primary hover:text-light-secondary transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Ver detalhes</span>
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+                </a>
+              </footer>
+            </div>
+          </article>
+
+          <!-- Visual Confirmation Summary Card -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="lg:col-span-5 bg-light-surface-container-lowest rounded-xl border border-light-outline-variant p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <h2 class="font-headline text-headline-sm text-light-primary" data-design-text-token="headline-sm">Resumo das confirmações</h2>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Situação da banda para o show de 18 de janeiro.</p>
+            </div>
+
+            <!-- Visual Progress Bar -->
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="w-full h-3.5 rounded-full bg-light-surface-container overflow-hidden flex" role="img" aria-label="8 confirmados, 2 pendentes, 1 ausente">
+                <div id="bar-confirmed" class="bg-success h-full transition-all duration-surface-enter" style="width: 72.7%;"></div>
+                <div id="bar-pending" class="bg-amber h-full transition-all duration-surface-enter" style="width: 18.2%;"></div>
+                <div id="bar-absent" class="bg-light-error h-full transition-all duration-surface-enter" style="width: 9.1%;"></div>
+              </div>
+
+              <div class="flex flex-col gap-2.5 pt-gutter-xs">
+                <div class="flex items-center justify-between p-3 rounded-md bg-light-surface-container-low">
+                  <div class="flex items-center gap-2.5">
+                    <span class="w-3 h-3 rounded-full bg-success" aria-hidden="true"></span>
+                    <span class="font-body text-label-lg text-light-on-surface" data-design-text-token="label-lg">Confirmados</span>
+                  </div>
+                  <span id="count-confirmed" class="font-mono text-mono-sm text-light-primary tabular-nums" data-design-text-token="mono-sm">8 integrantes</span>
+                </div>
+
+                <div class="flex items-center justify-between p-3 rounded-md bg-light-surface-container-low">
+                  <div class="flex items-center gap-2.5">
+                    <span class="w-3 h-3 rounded-full bg-amber" aria-hidden="true"></span>
+                    <span class="font-body text-label-lg text-light-on-surface" data-design-text-token="label-lg">Pendentes</span>
+                  </div>
+                  <span id="count-pending" class="font-mono text-mono-sm text-light-primary tabular-nums" data-design-text-token="mono-sm">2 integrantes</span>
+                </div>
+
+                <div class="flex items-center justify-between p-3 rounded-md bg-light-surface-container-low">
+                  <div class="flex items-center gap-2.5">
+                    <span class="w-3 h-3 rounded-full bg-light-error" aria-hidden="true"></span>
+                    <span class="font-body text-label-lg text-light-on-surface" data-design-text-token="label-lg">Ausentes</span>
+                  </div>
+                  <span id="count-absent" class="font-mono text-mono-sm text-light-primary tabular-nums" data-design-text-token="mono-sm">1 integrante</span>
+                </div>
+              </div>
+            </div>
+
+            <a href="#evento-destaque" class="inline-flex items-center justify-center gap-2 rounded-md bg-light-surface-container-low hover:bg-light-surface-container text-light-primary px-gutter-md py-2.5 font-body text-label-lg transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">group</span>
+              <span data-design-text-token="label-lg">Ver lista de presenças</span>
+            </a>
+          </article>
+        </section>
+
+        <!-- Upcoming Events List -->
+        <section id="lista-eventos" class="flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between">
+            <h2 class="font-headline text-headline-md text-light-primary" data-design-text-token="headline-md">Próximos eventos</h2>
+            <a href="#lista-eventos" class="font-body text-label-lg text-light-secondary hover:underline">Ver calendário completo</a>
+          </div>
+
+          <div id="event-list-grid" class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md items-stretch">
+            <a href="#evento-destaque" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-sm transition-colors duration-state-change hover:bg-light-surface-container-low h-full">
+              <div class="flex items-start justify-between gap-gutter-sm">
+                <div class="flex flex-col gap-1.5">
+                  <span data-component-id="badge-coral" data-component-type="badge" data-component-variant="status" class="inline-flex items-center gap-1.5 w-fit rounded-full bg-light-secondary-container text-light-on-secondary-container px-2.5 py-0.5 font-body text-label-sm">
+                    <span class="material-symbols-outlined text-[14px]" aria-hidden="true">music_note</span>
+                    <span data-design-text-token="label-sm">Show</span>
+                  </span>
+                  <h3 class="font-body text-title-md text-light-primary" data-design-text-token="title-md">Noite de Música ao Vivo</h3>
+                </div>
+                <span class="material-symbols-outlined text-light-on-surface-variant text-[20px]" aria-hidden="true">chevron_right</span>
+              </div>
+              <div class="flex flex-wrap items-center gap-x-gutter-md gap-y-1 text-light-on-surface-variant">
+                <span class="font-body text-body-md tabular-nums" data-design-text-token="body-md">18 de jan • 20h</span>
+                <span class="font-body text-body-md" data-design-text-token="body-md">Espaço Cultural Central</span>
+              </div>
+            </a>
+
+            <a href="#lista-eventos" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-sm transition-colors duration-state-change hover:bg-light-surface-container-low h-full">
+              <div class="flex items-start justify-between gap-gutter-sm">
+                <div class="flex flex-col gap-1.5">
+                  <span data-component-id="badge-amber" data-component-type="badge" data-component-variant="status" class="inline-flex items-center gap-1.5 w-fit rounded-full bg-amber-container text-on-amber-container px-2.5 py-0.5 font-body text-label-sm">
+                    <span class="material-symbols-outlined text-[14px]" aria-hidden="true">tune</span>
+                    <span data-design-text-token="label-sm">Ensaio</span>
+                  </span>
+                  <h3 class="font-body text-title-md text-light-primary" data-design-text-token="title-md">Ensaio Geral de Repertório</h3>
+                </div>
+                <span class="material-symbols-outlined text-light-on-surface-variant text-[20px]" aria-hidden="true">chevron_right</span>
+              </div>
+              <div class="flex flex-wrap items-center gap-x-gutter-md gap-y-1 text-light-on-surface-variant">
+                <span class="font-body text-body-md tabular-nums" data-design-text-token="body-md">15 de jan • 19h</span>
+                <span class="font-body text-body-md" data-design-text-token="body-md">Estúdio Harmonia (Sala B)</span>
+              </div>
+            </a>
+
+            <a href="#lista-eventos" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-sm transition-colors duration-state-change hover:bg-light-surface-container-low h-full">
+              <div class="flex items-start justify-between gap-gutter-sm">
+                <div class="flex flex-col gap-1.5">
+                  <span data-component-id="badge-amber" data-component-type="badge" data-component-variant="status" class="inline-flex items-center gap-1.5 w-fit rounded-full bg-amber-container text-on-amber-container px-2.5 py-0.5 font-body text-label-sm">
+                    <span class="material-symbols-outlined text-[14px]" aria-hidden="true">tune</span>
+                    <span data-design-text-token="label-sm">Ensaio</span>
+                  </span>
+                  <h3 class="font-body text-title-md text-light-primary" data-design-text-token="title-md">Ajuste de Metais e Voz</h3>
+                </div>
+                <span class="material-symbols-outlined text-light-on-surface-variant text-[20px]" aria-hidden="true">chevron_right</span>
+              </div>
+              <div class="flex flex-wrap items-center gap-x-gutter-md gap-y-1 text-light-on-surface-variant">
+                <span class="font-body text-body-md tabular-nums" data-design-text-token="body-md">11 de jan • 19h30</span>
+                <span class="font-body text-body-md" data-design-text-token="body-md">Estúdio Harmonia (Sala A)</span>
+              </div>
+            </a>
+
+            <a href="#lista-eventos" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-sm transition-colors duration-state-change hover:bg-light-surface-container-low h-full">
+              <div class="flex items-start justify-between gap-gutter-sm">
+                <div class="flex flex-col gap-1.5">
+                  <span data-component-id="badge-coral" data-component-type="badge" data-component-variant="status" class="inline-flex items-center gap-1.5 w-fit rounded-full bg-light-secondary-container text-light-on-secondary-container px-2.5 py-0.5 font-body text-label-sm">
+                    <span class="material-symbols-outlined text-[14px]" aria-hidden="true">music_note</span>
+                    <span data-design-text-token="label-sm">Show</span>
+                  </span>
+                  <h3 class="font-body text-title-md text-light-primary" data-design-text-token="title-md">Festival de Verão da Praça</h3>
+                </div>
+                <span class="material-symbols-outlined text-light-on-surface-variant text-[20px]" aria-hidden="true">chevron_right</span>
+              </div>
+              <div class="flex flex-wrap items-center gap-x-gutter-md gap-y-1 text-light-on-surface-variant">
+                <span class="font-body text-body-md tabular-nums" data-design-text-token="body-md">25 de jan • 18h30</span>
+                <span class="font-body text-body-md" data-design-text-token="body-md">Praça das Artes</span>
+              </div>
+            </a>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <!-- Mobile Bottom Navigation -->
+    <nav aria-label="Navegação móvel" class="fixed bottom-0 inset-x-0 z-30 lg:hidden bg-light-surface-container-lowest border-t border-light-outline-variant px-2 py-2 grid grid-cols-4 gap-1">
+      <a href="#topo" aria-current="page" class="flex flex-col items-center justify-center gap-0.5 py-1 rounded-sm text-light-primary font-body text-label-sm">
+        <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">home</span>
+        <span data-design-text-token="label-sm">Início</span>
+      </a>
+      <a href="#lista-eventos" class="flex flex-col items-center justify-center gap-0.5 py-1 rounded-sm text-light-on-surface-variant font-body text-label-sm">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">calendar_month</span>
+        <span data-design-text-token="label-sm">Calendário</span>
+      </a>
+      <a href="members.html" class="flex flex-col items-center justify-center gap-0.5 py-1 rounded-sm text-light-on-surface-variant font-body text-label-sm">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">groups</span>
+        <span data-design-text-token="label-sm">Integrantes</span>
+      </a>
+      <a href="#evento-destaque" class="flex flex-col items-center justify-center gap-0.5 py-1 rounded-sm text-light-on-surface-variant font-body text-label-sm">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">fact_check</span>
+        <span data-design-text-token="label-sm">Presenças</span>
+      </a>
+    </nav>
+  </div>
+
+  <!-- Modal Novo Evento (Admin) -->
+  <div id="modal-novo-evento" hidden class="fixed inset-0 z-50 bg-light-primary/40 flex items-center justify-center p-gutter-md">
+    <div class="bg-light-surface-container-lowest rounded-xl border border-light-outline-variant p-gutter-lg w-full max-w-md shadow-lg flex flex-col gap-gutter-md" role="dialog" aria-modal="true" aria-labelledby="modal-titulo">
+      <div class="flex items-center justify-between">
+        <h2 id="modal-titulo" class="font-headline text-headline-sm text-light-primary">Novo evento da banda</h2>
+        <button id="btn-fechar-modal" type="button" aria-label="Fechar" class="w-9 h-9 rounded-full bg-light-surface-container-low text-light-on-surface flex items-center justify-center hover:bg-light-surface-container">
+          <span class="material-symbols-outlined text-[20px]">close</span>
+        </button>
+      </div>
+      <form id="form-novo-evento" class="flex flex-col gap-gutter-md">
+        <label class="flex flex-col gap-1.5">
+          <span class="font-body text-label-md text-light-on-surface">Nome do evento</span>
+          <input name="title" type="text" required placeholder="Ex.: Ensaio acústico de sexta" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2.5 font-body text-body-md text-light-on-surface">
+        </label>
+        <div class="grid grid-cols-2 gap-gutter-sm">
+          <label class="flex flex-col gap-1.5">
+            <span class="font-body text-label-md text-light-on-surface">Tipo</span>
+            <select id="event-type" name="event_type" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-3 py-2.5 font-body text-body-md text-light-on-surface">
+              <option value="show">Show</option>
+              <option value="rehearsal">Ensaio</option>
+            </select>
+          </label>
+          <label class="flex flex-col gap-1.5">
+            <span class="font-body text-label-md text-light-on-surface">Data</span>
+            <input name="event_date" type="date" required class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-3 py-2.5 font-body text-body-md text-light-on-surface">
+          </label>
+        </div>
+        <div class="grid grid-cols-2 gap-gutter-sm">
+          <label class="flex flex-col gap-1.5"><span class="font-body text-label-md text-light-on-surface">Horário</span><input name="start_time" type="time" required class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-3 py-2.5 font-body text-body-md text-light-on-surface"></label>
+          <label id="soundcheck-field" class="flex flex-col gap-1.5"><span class="font-body text-label-md text-light-on-surface">Passagem de som</span><input name="soundcheck_time" type="time" required class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-3 py-2.5 font-body text-body-md text-light-on-surface"></label>
+        </div>
+        <label class="flex flex-col gap-1.5">
+          <span class="font-body text-label-md text-light-on-surface">Local</span>
+          <input name="location" type="text" required placeholder="Estúdio Harmonia" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2.5 font-body text-body-md text-light-on-surface">
+        </label>
+        <label class="flex flex-col gap-1.5"><span class="font-body text-label-md text-light-on-surface">Observações</span><textarea name="notes" rows="3" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2.5 font-body text-body-md text-light-on-surface"></textarea></label>
+        <div class="flex justify-end gap-gutter-sm pt-2">
+          <button id="btn-cancelar-modal" type="button" class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant px-gutter-md py-2.5 font-body text-label-lg text-light-on-surface">Cancelar</button>
+          <button type="submit" class="rounded-md bg-light-primary text-light-on-primary px-gutter-lg py-2.5 font-body text-label-lg">Salvar evento</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="api.js"></script>
+  <script src="dashboard.js"></script>
+  
+
+
+</body></html>
